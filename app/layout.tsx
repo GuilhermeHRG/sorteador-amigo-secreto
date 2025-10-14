@@ -5,9 +5,9 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  title: 'Sorteador',
+  description: 'Sorteador Amigo Secreto',
+  generator: 'By Guilherme Guelere',
 }
 
 export default function RootLayout({
@@ -16,8 +16,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="pt-BR">
+      <body className={`font-sans text-gray-100 ${GeistSans.variable} ${GeistMono.variable}`}>
         {children}
         <Analytics />
       </body>
